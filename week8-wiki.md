@@ -9,4 +9,6 @@ Design new interview question
 How long have you lived separately with your lover?
 Reason?
 Existing project problem.
+Share emotion? Learn love’s emotion?
+
 
