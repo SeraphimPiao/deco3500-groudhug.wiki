@@ -12,3 +12,6 @@ Existing project problem.
 Share emotion? Learn love’s emotion?
 
 
+
+Feedback from team stand up:
+
