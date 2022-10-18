@@ -11,7 +11,9 @@ LDRRs relies on "couple technologies" and we had reviewed some of them:
 * Couple Space: Phone app
 * Pocket Bot: https://doi.org/10.1145/3479589
 * Telepresence Robots & Smart Hometools: https://doi-org.ezproxy.library.uq.edu.au/10.1145/3357236.3395467
-* Smart Pillow: https://2020.design-united.nl/day-1-hybrids/the-making-of-a-smart-pillow/\Among the existing couple technology, technology which could provide somewhat a physical presence of each other, especially can those which could pass on emotional value(Kissenger) are deemed to be more effective than other technologies. \User needs that brought up by literatures:
+* Smart Pillow: https://2020.design-united.nl/day-1-hybrids/the-making-of-a-smart-pillow/<br />
+Among the existing couple technology, technology which could provide somewhat a physical presence of each other, especially can those which could pass on emotional value(Kissenger) are deemed to be more effective than other technologies.<br />
+User needs that brought up by literatures:
 * Joint Activity 
 * Physical interaction 
 * Mobile
@@ -19,9 +21,14 @@ LDRRs relies on "couple technologies" and we had reviewed some of them:
 Up until this point, we can still only roughly picture what we want to design. So we went on to investigate user needs with actual target users.
 ## Surveys & interviews
 
+# Derived problem space and potential design opportunities 
+
+# Design iterations
+
 
 # User Evaluation
 ## System Usability Scale(SUS)
+## Thnik aloud
 
 # References
 Long Distance Relationship Statistics. (n.d.). Retrieved October 18, 2022, from https://www.longdistancerelationshipstatistics.com/ 
