@@ -35,12 +35,12 @@ Reflecting on the research, current couple technology market leaves a gap in add
 ## First Prototype
 ![微信图片_202210181428331](https://user-images.githubusercontent.com/90046643/196457360-6f3fb0a8-1bb0-4fa2-b3ad-01427cc2cdc4.jpg)
 ![微信图片_202210181428332](https://user-images.githubusercontent.com/90046643/196457368-d4c727f8-1147-4b24-908b-119a58a881ed.jpg)
-![微信图片_20221018142833](https://user-images.githubusercontent.com/90046643/196457371-7d027535-81d7-4617-b7a2-692675343ada.jpg)
+![微信图片_20221018142833](https://user-images.githubusercontent.com/90046643/196457371-7d027535-81d7-4617-b7a2-692675343ada.jpg)<br />
 The picture above is the prototype that we have made. The reaseon that we choose arduino board with a touch sensor and a servo motor to implement the idea is that they are relatively mature hardware platform and easy to learn. Also, the whole system is in a small size which can be easily embedded with a pillow without subtaging the comfort. <br />
 However, after testing, the servo motor can not vibrate in the level that we expected, and the touch sensor was not sensitive enough to realize the function. So we had no choice but to given up on this prototype. However, the combination of arduino board and small sensors are a workable solution, it is just we need to replace with other sensors.   
 
 ## Second Prototype
-![微信图片_202210181428333](https://user-images.githubusercontent.com/90046643/196457527-efb40feb-8446-4e9e-8673-59437304b226.jpg)
+![微信图片_202210181428333](https://user-images.githubusercontent.com/90046643/196457527-efb40feb-8446-4e9e-8673-59437304b226.jpg)<br />
 The picture above is our second prototype and it is achieved through the combination of light sensor and rotor motor. After finsihed some tests, the rotor motor meet our expectation, however, the light sensor could not do so. Therefore, we ditched the light sensor and started looking for other type of sensor for the next iteration. 
 
 ## Final Prototype
@@ -51,12 +51,29 @@ https://drive.google.com/file/d/1kw834AwkFTi-ayBSi1547G0x3simyW5-/view?usp=shari
 
 
 # User Evaluation
-After testing the function of the prototype, we decided to use its usability 
-## System Usability Scale(SUS)
-## Thnik aloud
+After testing the function of the prototype, we decided to test its usability. 
+## First round: System Usability Scale(SUS)
+System Usability Scale, is a technology-independent and sample size-independent. What it does is basically invites users to fully experience the system first, then fill out the scale that we had given them. In this case, we invited 7 users between the age of 18-25 who had or were in a long-distance relationship to use our prototype. Afterward, we asked them to fill out the classic 10-item SUS questionnaire with 5 response options.
+![Screenshot 2022-10-19 012907](https://user-images.githubusercontent.com/90046643/196502799-a6f1b18b-554a-4096-ae7b-f20d0d461f96.jpg)
+![Screenshot 2022-10-19 012953](https://user-images.githubusercontent.com/90046643/196502812-d71fc59b-4702-4538-9a1a-f1ace2cbd128.jpg)<br />
+### Test results and analysis
+![SUS RESULT1](https://user-images.githubusercontent.com/90046643/196503339-1a9b8f18-92cf-4d35-9d22-7f8c7fc14580.jpg)<br />
+As it is shown in the picture above, we can see that 5 out of 7 people achieved a grade over 68.  According to Jeff Sauro's graph, 5 out of the 7 people achieved a good grade in the SUS useability test(Jeff Sauro, n.d.). Overall, our prototype had good perceived usability in this test session.<br /><br />
+![Box Plot](https://user-images.githubusercontent.com/90046643/196503358-37b17208-3ebd-47d9-9488-da3ecf91a4c9.png)<br />
+By calculating the average score for each question, we created The box plot of responses. By looking at the Box Plots graph, we have the following findings:<br />
+Firstly, box for question 3 and 4 are relatively longer than others, which indicates that user feedback was not consistent. In contrast, boxes of questions 5 and 9 are the shortest, so it is obvious that users had consistent feedback for them. By looking at the box for question 5, 7, 8, and 9, the shape is almost in a line, which indicates that all users are consistent with their attitude towards these aspects of our prototype. And by cross-checking with the 10 questionnaires, it can be analyzed that our prototype is easy to use for beginners. 
+
+## Second round: Interview
+After users have had played with the prototype and familiar with the concept, we interviewed them about their opinion of the system and imagine their user experience with it. <br />
+As a result, 6 out of 7 people said that this system may help with their romantic relationship by improving their communication, and enable their loved one to know them better.
+
+
+# Work Distribution
+
 
 # References
-Long Distance Relationship Statistics. (n.d.). Retrieved October 18, 2022, from https://www.longdistancerelationshipstatistics.com/ 
-Stafford, L.; Canary, D. J. Equity and Interdependence as Predictors of Relational Maintenance Strategies. Journal of Family Communication 2006, 6 (4), 227–254. 
+Jeff Sauro, P. D. 5 ways to interpret a sus score. https://measuringu.com/interpret-sus-score/ (accessed Oct 19,  2022).<br /> 
+Long Distance Relationship Statistics. (n.d.). Retrieved October 18, 2022, from https://www.longdistancerelationshipstatistics.com/ <br />
+Rempel, J. K.; Holmes, J. G.; Zanna, M. P. Trust in Close Relationships. Journal of Personality and Social Psychology 1985, 49 (1), 95–112.<br /> 
+Stafford, L.; Canary, D. J. Equity and Interdependence as Predictors of Relational Maintenance Strategies. Journal of Family Communication 2006, 6 (4), 227–254. <br />
 Taneja, S., & Goyal, P. (2020). Impact of Physical Proximity in Romantic Relationships on Trust, Commitment and Relationship Satisfaction among Young Adults. Indian Journal of Mental Health, 7(1), 15-20.
-Rempel, J. K.; Holmes, J. G.; Zanna, M. P. Trust in Close Relationships. Journal of Personality and Social Psychology 1985, 49 (1), 95–112. 
