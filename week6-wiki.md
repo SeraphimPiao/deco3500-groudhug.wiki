@@ -13,10 +13,6 @@ Wanqi Yang:
 Zhongyang Zheng:
 I conducted an interview with a 30 years old lady. She said that she wanted a product with a digital personality of it’s user inside. It’s a kind of ai that can copy the personality of it’s user. For example, if the user likes apple, the ai will say “I like apple” when the ai is asked”what fruit do you like”. 
 
-Pinyuan Wang:
-Based on the ideated function of our design, I made a storyboard to address user scenario link to the storyboard https://drive.google.com/drive/folders/1CSfCIumysyIhPS_LYFULS70LtW865e8-?usp=sharing
-
-Feedback from team stand up:
 
 
 
