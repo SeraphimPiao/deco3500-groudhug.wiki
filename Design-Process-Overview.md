@@ -12,23 +12,51 @@ LDRRs relies on "couple technologies" and we had reviewed some of them:
 * Pocket Bot: https://doi.org/10.1145/3479589
 * Telepresence Robots & Smart Hometools: https://doi-org.ezproxy.library.uq.edu.au/10.1145/3357236.3395467
 * Smart Pillow: https://2020.design-united.nl/day-1-hybrids/the-making-of-a-smart-pillow/<br />
-Among the existing couple technology, technology which could provide somewhat a physical presence of each other, especially can those which could pass on emotional value(Kissenger) are deemed to be more effective than other technologies.<br />
+Among the existing couple technology, technology which could provide somewhat a physical presence of each other, especially those which could pass on emotional value(Kissenger, Pocket Bot) are deemed to be more effective than other technologies.<br />
 User needs that brought up by literatures:
 * Joint Activity 
 * Physical interaction 
+* Emotional value
 * Mobile
-* Survillance over social media to provide sense of security
+* Survillance over social media to provide sense of security<br />
+On the other hand, Sanya Taneja and her colleague ran a test with 40 people who aged between 18-25 years old, and they found that young adults lovers who are physcially distant from each other, tend to have a lower level of trust compared to other couples(Taneja & Goyal, 2020). While Rempel et al believed that trut one of the most important element in maintaing close relationships(Rempel et al., 1985). Now, the question for us has evolved to what system we can provide to distant couples so they can give each other a sense of security and emotional value. At the same time, physical interaction should also take place.<br />
 Up until this point, we can still only roughly picture what we want to design. So we went on to investigate user needs with actual target users.
 ## Surveys & interviews
+We interviewed 5 couples who had or were in a long-distance romantic relationship, and when being asked what could be the key to maintain a long distance relationship, all of them chose meet in person. And when being asked if they have any daily routines to do to maintain the relationship, 4 of them indicated that they always have a video chatting with each other before/on bed.    
 
 # Derived problem space and potential design opportunities 
+Texting and video chatting coould meet the basic demand of communication between couples. However, having a realtionship is about keeping each other company, physically being there for each other and provide emotional value when she(he) feels uncomfortable. Just like Stafford and his colleague indicated in 2006, that "frequent physical colocation is often assumed to be essential to developing successful (i.e., satisfying and stable) romantic relationships"(Stafford & Canary, 2006).<br />
+Reflecting on the research, current couple technology market leaves a gap in addressing such issues, where our design opportunity lies in.
+   
 
 # Design iterations
+## Why the pillow?
+
+## First Prototype
+![微信图片_202210181428331](https://user-images.githubusercontent.com/90046643/196457360-6f3fb0a8-1bb0-4fa2-b3ad-01427cc2cdc4.jpg)
+![微信图片_202210181428332](https://user-images.githubusercontent.com/90046643/196457368-d4c727f8-1147-4b24-908b-119a58a881ed.jpg)
+![微信图片_20221018142833](https://user-images.githubusercontent.com/90046643/196457371-7d027535-81d7-4617-b7a2-692675343ada.jpg)
+The picture above is the prototype that we have made. The reaseon that we choose arduino board with a touch sensor and a servo motor to implement the idea is that they are relatively mature hardware platform and easy to learn. Also, the whole system is in a small size which can be easily embedded with a pillow without subtaging the comfort. <br />
+However, after testing, the servo motor can not vibrate in the level that we expected, and the touch sensor was not sensitive enough to realize the function. So we had no choice but to given up on this prototype. However, the combination of arduino board and small sensors are a workable solution, it is just we need to replace with other sensors.   
+
+## Second Prototype
+![微信图片_202210181428333](https://user-images.githubusercontent.com/90046643/196457527-efb40feb-8446-4e9e-8673-59437304b226.jpg)
+The picture above is our second prototype and it is achieved through the combination of light sensor and rotor motor. After finsihed some tests, the rotor motor meet our expectation, however, the light sensor could not do so. Therefore, we ditched the light sensor and started looking for other type of sensor for the next iteration. 
+
+## Final Prototype
+![微信图片_202210181428334](https://user-images.githubusercontent.com/90046643/196457585-f6fad3d0-1122-4157-a5ba-a03644a45b35.jpg)<br />
+At the third prototype, which is also our last prototype, we switched to use a ultrasonic distance sensor, and test results of the whole system finally meet our expectation. <br />
+Here's the link to the video of the final prototype<br />
+https://drive.google.com/file/d/1kw834AwkFTi-ayBSi1547G0x3simyW5-/view?usp=sharing
 
 
 # User Evaluation
+After testing the function of the prototype, we decided to use its usability 
 ## System Usability Scale(SUS)
 ## Thnik aloud
 
 # References
 Long Distance Relationship Statistics. (n.d.). Retrieved October 18, 2022, from https://www.longdistancerelationshipstatistics.com/ 
+Stafford, L.; Canary, D. J. Equity and Interdependence as Predictors of Relational Maintenance Strategies. Journal of Family Communication 2006, 6 (4), 227–254. 
+Taneja, S., & Goyal, P. (2020). Impact of Physical Proximity in Romantic Relationships on Trust, Commitment and Relationship Satisfaction among Young Adults. Indian Journal of Mental Health, 7(1), 15-20.
+Rempel, J. K.; Holmes, J. G.; Zanna, M. P. Trust in Close Relationships. Journal of Personality and Social Psychology 1985, 49 (1), 95–112. 
