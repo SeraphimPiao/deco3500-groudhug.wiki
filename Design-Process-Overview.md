@@ -3,9 +3,9 @@
 ![poster](https://user-images.githubusercontent.com/90046643/196353545-333bfd94-94e8-4788-b9cc-61b5d7232d1a.jpg)
 # Identify Problem Space & User needs
 ## Long-distance relationship statistics: 
-14 million couples define themselves as a having a long distance relationship and 40% of long-distance relationship ends with a break-up(longdistancerelationshipstatistics, n.d.)
+14 million couples define themselves as a having a long distance relationship and 40% of long-distance relationship ends with a break-up(longdistancerelationshipstatistics, n.d.). Alough 
 ## Findings from Academic Studies
-LDRRs relies on "couple technologies" and we had reviewed some of them:
+### LDRR relies on "couple technologies" and we had reviewed some of them:
 * Kissenger: https://doi.org/10.1016/j.ijhcs.2014.05.004
 * FurFur: https://doiorg.ezproxy.library.uq.edu.au/10.1145/2851581.2892313
 * Couple Space: Phone app
@@ -13,16 +13,16 @@ LDRRs relies on "couple technologies" and we had reviewed some of them:
 * Telepresence Robots & Smart Hometools: https://doi-org.ezproxy.library.uq.edu.au/10.1145/3357236.3395467
 * Smart Pillow: https://2020.design-united.nl/day-1-hybrids/the-making-of-a-smart-pillow/<br />
 Among the existing couple technology, technology which could provide somewhat a physical presence of each other, especially those which could pass on emotional value(Kissenger, Pocket Bot) are deemed to be more effective than other technologies.<br />
-User needs that brought up by literatures:
+### User needs that brought up above literatures:
 * Joint Activity 
 * Physical interaction 
 * Emotional value
 * Mobile
 * Survillance over social media to provide sense of security<br />
-On the other hand, Sanya Taneja and her colleague ran a test with 40 people who aged between 18-25 years old, and they found that young adults lovers who are physcially distant from each other, tend to have a lower level of trust compared to other couples(Taneja & Goyal, 2020). While Rempel et al believed that trut one of the most important element in maintaing close relationships(Rempel et al., 1985). Now, the question for us has evolved to what system we can provide to distant couples so they can give each other a sense of security and emotional value. At the same time, physical interaction should also take place.<br />
-Up until this point, we can still only roughly picture what we want to design. So we went on to investigate user needs with actual target users.
+On the other hand, Sanya Taneja and her colleague ran a test with 40 people who aged between 18-25 years old, and they found that young adults lovers who are physcially distant from each other, tend to have a lower level of trust compared to other couples(Taneja & Goyal, 2020). According to Rempel et al, trust is one of the most important element in maintaing close relationships(Rempel et al., 1985). Now, the question for us has evolved to what system we can provide to distant couples so they can make them trust each other, providing each other a sense of security and emotional value. At the same time, physical interaction should also take place.<br />
+Up until this point, we can roughly picture what we want to design. So we went on to investigate user needs with actual target users.
 ## Surveys & interviews
-We interviewed 5 couples who had or were in a long-distance romantic relationship, and when being asked what could be the key to maintain a long distance relationship, all of them chose meet in person. And when being asked if they have any daily routines to do to maintain the relationship, 4 of them indicated that they always have a video chatting with each other before/on bed.    
+We interviewed 5 couples who had or were in a long-distance romantic relationship. When being asked what could be the key to maintain a long distance relationship, all of them chose meet in person. And when being asked if they have any daily routines to do to maintain the relationship, 4 of them indicated that they always have a video chatting with each other before/on bed.    
 
 # Derived problem space and potential design opportunities 
 Texting and video chatting coould meet the basic demand of communication between couples. However, having a realtionship is about keeping each other company, physically being there for each other and provide emotional value when she(he) feels uncomfortable. Just like Stafford and his colleague indicated in 2006, that "frequent physical colocation is often assumed to be essential to developing successful (i.e., satisfying and stable) romantic relationships"(Stafford & Canary, 2006).<br />
@@ -31,7 +31,7 @@ Reflecting on the research, current couple technology market leaves a gap in add
 
 # Design iterations
 ## Why the pillow?
-
+Time in bed is one of the most private times for people, which is also the most relaxed time of the day. Academic studies indicated that having a deep, quality open-hearted conversation would help to maintain a close relationship, while our previous user research indicated that most LDR couples tend to have a bedtime chatting session. Therefore, a pillow was the best choice for us to implement the system since it is not only location specific but also could provide a sense of belonging and companionship.  <br /> 
 ## First Prototype
 ![微信图片_202210181428331](https://user-images.githubusercontent.com/90046643/196457360-6f3fb0a8-1bb0-4fa2-b3ad-01427cc2cdc4.jpg)
 ![微信图片_202210181428332](https://user-images.githubusercontent.com/90046643/196457368-d4c727f8-1147-4b24-908b-119a58a881ed.jpg)
@@ -51,6 +51,9 @@ https://drive.google.com/file/d/1kw834AwkFTi-ayBSi1547G0x3simyW5-/view?usp=shari
 
 
 # User Evaluation
+
+![微信图片_202210181428335](https://user-images.githubusercontent.com/90046643/196583554-b064a8ad-79dc-445b-a7ac-c8edbe3b3e26.jpg)
+
 After testing the function of the prototype, we decided to test its usability. 
 ## First round: System Usability Scale(SUS)
 System Usability Scale, is a technology-independent and sample size-independent. What it does is basically invites users to fully experience the system first, then fill out the scale that we had given them. In this case, we invited 7 users between the age of 18-25 who had or were in a long-distance relationship to use our prototype. Afterward, we asked them to fill out the classic 10-item SUS questionnaire with 5 response options.
@@ -66,6 +69,7 @@ Firstly, box for question 3 and 4 are relatively longer than others, which indic
 ## Second round: Interview
 After users have had played with the prototype and familiar with the concept, we interviewed them about their opinion of the system and imagine their user experience with it. <br />
 As a result, 6 out of 7 people said that this system may help with their romantic relationship by improving their communication, and enable their loved one to know them better.
+
 
 
 # Work Distribution
