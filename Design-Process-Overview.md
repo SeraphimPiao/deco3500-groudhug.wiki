@@ -18,7 +18,7 @@ Among the existing couple technology, technology which could provide somewhat a 
 * Physical interaction 
 * Emotional value
 * Mobile
-* Survillance over social media to provide sense of security<br />
+* Provide sense of security<br />
 On the other hand, Sanya Taneja and her colleague ran a test with 40 people who aged between 18-25 years old, and they found that young adults lovers who are physcially distant from each other, tend to have a lower level of trust compared to other couples(Taneja & Goyal, 2020). According to Rempel et al, trust is one of the most important element in maintaing close relationships(Rempel et al., 1985). Now, the question for us has evolved to what system we can provide to distant couples so they can make them trust each other, providing each other a sense of security and emotional value. At the same time, physical interaction should also take place.<br />
 Up until this point, we can roughly picture what we want to design. So we went on to investigate user needs with actual target users.
 ## Surveys & interviews
@@ -55,8 +55,8 @@ https://drive.google.com/file/d/1kw834AwkFTi-ayBSi1547G0x3simyW5-/view?usp=shari
 ![微信图片_202210181428335](https://user-images.githubusercontent.com/90046643/196583554-b064a8ad-79dc-445b-a7ac-c8edbe3b3e26.jpg)
 
 After testing the function of the prototype, we decided to test its usability. 
-## First round: System Usability Scale(SUS)
-System Usability Scale, is a technology-independent and sample size-independent. What it does is basically invites users to fully experience the system first, then fill out the scale that we had given them. In this case, we invited 7 users between the age of 18-25 who had or were in a long-distance relationship to use our prototype. Afterward, we asked them to fill out the classic 10-item SUS questionnaire with 5 response options.
+## System Usability Scale(SUS)
+System Usability Scale, is a technology-independent and sample size-independent. What it does is basically invites users to fully experience the system first, then fill out the scale that we had given them. In this case, we invited 7 users (4 men and 3 women) between the age of 18-25 who had or were in a long-distance relationship to use our prototype. Afterward, we asked them to fill out the classic 10-item SUS questionnaire with 5 response options.
 ![Screenshot 2022-10-19 012907](https://user-images.githubusercontent.com/90046643/196502799-a6f1b18b-554a-4096-ae7b-f20d0d461f96.jpg)
 ![Screenshot 2022-10-19 012953](https://user-images.githubusercontent.com/90046643/196502812-d71fc59b-4702-4538-9a1a-f1ace2cbd128.jpg)<br />
 ### Test results and analysis
@@ -66,11 +66,13 @@ As it is shown in the picture above, we can see that 5 out of 7 people achieved 
 By calculating the average score for each question, we created The box plot of responses. By looking at the Box Plots graph, we have the following findings:<br />
 Firstly, box for question 3 and 4 are relatively longer than others, which indicates that user feedback was not consistent. In contrast, boxes of questions 5 and 9 are the shortest, so it is obvious that users had consistent feedback for them. By looking at the box for question 5, 7, 8, and 9, the shape is almost in a line, which indicates that all users are consistent with their attitude towards these aspects of our prototype. And by cross-checking with the 10 questionnaires, it can be analyzed that our prototype is easy to use for beginners. 
 
-## Second round: Interview
-After users have had played with the prototype and familiar with the concept, we interviewed them about their opinion of the system and imagine their user experience with it. <br />
-As a result, 6 out of 7 people said that this system may help with their romantic relationship by improving their communication, and enable their loved one to know them better.
+## Interview
+After users have had played with the prototype and familiar with the concept, we interviewed them about their opinion of the system reflecting on their user experience with it. <br />
+As a result, 6 out of 7 people said that this system may help long-distance romantic relationship by improving their communication, and enable their loved one to know them better.<br />
+However, there are also some really good advices on how to expand the fucntion, for example there are participants saying that they might not use the pillow if there had been serious conflicts between them. This actually inspired us that maybe we can make two kinds of pillow, one for man and one for woman. Or intergate the system into smaller objects that could be ccarried around. <br />
+Overall, according to the results of user tests, it is blieved that our prototype has approached the solution of the problem space thgouh a novel path.      
 
-
+![interview 2 data](https://user-images.githubusercontent.com/90046643/196616783-da0b1d28-2417-4a2a-9009-6990e775500b.jpg)<br />
 
 # Work Distribution
 
