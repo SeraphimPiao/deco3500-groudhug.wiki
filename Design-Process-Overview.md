@@ -33,10 +33,10 @@ Reflecting on the research, the current couple technology market leaves a gap in
 # Design iterations
 ## Why the pillow?
 Time in bed is one of the most private times for people, which is also the most relaxed time of the day. Academic studies indicated that having a deep, quality open-hearted conversation would help to maintain a close relationship, while our previous user research indicated that most LDR couples tend to have a bedtime chatting session. Therefore, a pillow was the best choice for us to implement the system since it is not only location specific but also could provide a sense of belonging and companionship.  <br /> 
+
 ## First Prototype
-![微信图片_202210181428331](https://user-images.githubusercontent.com/90046643/196457360-6f3fb0a8-1bb0-4fa2-b3ad-01427cc2cdc4.jpg)
 ![微信图片_202210181428332](https://user-images.githubusercontent.com/90046643/196457368-d4c727f8-1147-4b24-908b-119a58a881ed.jpg)
-![微信图片_20221018142833](https://user-images.githubusercontent.com/90046643/196457371-7d027535-81d7-4617-b7a2-692675343ada.jpg)<br />
+<br />
 The picture above is the prototype that we have made. We choose an Arduino board with a touch sensor and a servo motor to implement the idea because they are relatively mature hardware platforms and easy to learn. Also, the whole system is small and can be easily embedded with a pillow without sabotaging the comfort. <br />
 However, after testing, the servo motor could not vibrate at the level we expected, and the touch sensor was not sensitive enough to realize the function. So we had no choice but to give up on this prototype. However, the combination of Arduino board and small sensors is a workable solution, and it just needs to be replaced with other sensors.   
 
