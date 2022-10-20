@@ -1,4 +1,4 @@
-![微信图片_20221020231653](https://user-images.githubusercontent.com/111935242/196959110-e5a5dafa-2ddf-48d6-93a8-bd4331048977.jpg)
+![微信图片_20221020231653](https://user-images.githubusercontent.com/111935242/196959110-e5a5dafa-2ddf-48d6-93a8-bd4331048977.jpg)  
 After the accelerometer, we chose the touch sensor to achieve our tap interaction. Although the touch range of the touch sensor is very limited, it is a far cry from the full surface interaction in our concept. But it is enough to be used as a test solution in the interactive prototype.
 
 
@@ -22,6 +22,5 @@ At the same time, we cooperate with the servo motor to generate vibration feedba
       delay(15);
   
         }
-  }`
-
+  }  `
 
