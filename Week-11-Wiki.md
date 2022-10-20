@@ -5,7 +5,7 @@ After the accelerometer, we chose the touch sensor to achieve our tap interactio
 ![微信图片_202210181428332](https://user-images.githubusercontent.com/90046643/196457368-d4c727f8-1147-4b24-908b-119a58a881ed.jpg)
 At the same time, we cooperate with the servo motor to generate vibration feedback. The reason for choosing the servo motor is that we think that the vibration of the rotor motor owned by the laboratory is a little weak and can not reach the vibration we need.
 
-
+Code:  
 `void loop() {
    currentState = digitalRead(SENSOR_PIN);
 
@@ -22,5 +22,5 @@ At the same time, we cooperate with the servo motor to generate vibration feedba
       delay(15);
   
         }
-  }  `
+  }`
 
