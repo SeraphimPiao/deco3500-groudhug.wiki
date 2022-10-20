@@ -47,6 +47,7 @@ However, in our internal test, it is found that when the value interval of the l
 
 Through our previous experience in making prototypes, we came up with the idea of using ultrasonic distance sensors. When the user taps the pillow, the distance between the hand and the pillow will become closer. The vibration sensor will then start working. This fits our requirements very well. At the same time the distance sensor is not easily affected by changes in the environment. So we finally found the right sensor.
 ![IMG_1982 2](https://user-images.githubusercontent.com/111407761/196991626-99023457-c445-41b1-8412-9f25b4e70472.JPG)
+
 Code:  
 // Reference: https://create.arduino.cc/projecthub/ibrahim-yassine/smart-healthy-chair-102765
 //Dynamic Innovator
