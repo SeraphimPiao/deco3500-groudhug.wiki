@@ -49,7 +49,7 @@ Through our previous experience in making prototypes, we came up with the idea o
 ![IMG_1982 2](https://user-images.githubusercontent.com/111407761/196991626-99023457-c445-41b1-8412-9f25b4e70472.JPG)
 
 Code:  
-// Reference: https://create.arduino.cc/projecthub/ibrahim-yassine/smart-healthy-chair-102765
+`// Reference: https://create.arduino.cc/projecthub/ibrahim-yassine/smart-healthy-chair-102765
 //Dynamic Innovator
 const int trigPin = 9;
 const int echoPin = 10;
@@ -102,7 +102,7 @@ else{
 
 // Prints the distance on the Serial Monitor
 Serial.println(distance);
-}
+}`
 
 
 
