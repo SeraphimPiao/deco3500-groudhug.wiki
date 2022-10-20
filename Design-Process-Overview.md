@@ -84,7 +84,7 @@ Overall, according to the results of user tests, it is believed that our prototy
 
 # Work Distribution
 Zhongyang Zheng: Project management, proposal, research, interview, analyzing interview result, plan, ppt, speech, presentation, designer, minute taker, wiki
-<br /><br />
+Puyao Wang：In charge of the project in the early stages of the literature as well as existing similar products to investigate—questionnaire design, delivery, return, and data analysis before product iteration. Also, find potential customers with experience in long-distance relationships to conduct one-on-one interviews and summarize them. In the follow-up stand up the presentation, I was responsible for creating part of the PowerPoint, explaining the findings of our project through the preliminary research, and summarizing them. Conducted a second interview and simple user survey after the product was in the design phase, which helped the product team to make changes to the product design.The final presentation is responsible for the presentation and for adding to the weekly wiki to ensure that the group's work is accurately uploaded.
 Pinyuan Wang: Project proposal, research, interview, analyzing interview result，user test and analyzing test results, storyboard, wiki design process overview
 
 # References
