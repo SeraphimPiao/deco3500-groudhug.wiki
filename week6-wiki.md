@@ -34,4 +34,7 @@ Wanqi Yang:
 Zhongyang Zheng:
 I conducted an interview with a 30 years old lady. She said that she wanted a product with a digital personality of it’s user inside. It’s a kind of ai that can copy the personality of it’s user. For example, if the user likes apple, the ai will say “I like apple” when the ai is asked”what fruit do you like”. 
 
+Chaoya Zhang:
+I conducted an interview with my friend. She and her boyfriend have been in a long-distance relationship for 3 months. She said it was important for them to always communicate and share their lives. Even if they talk all the time during the day, they still call for a long time before going to bed. "It's not uncomfortable for your ears if you use a headset for a long time when talking on the phone, and your arms get sore if you hold the phone in your hands." She says long phone calls can be tiring. And her biggest concern in a long-distance relationship is the fear of not feeling the other person's emotions properly. This is because it can lead to aggression and resentment building up, which is very unfriendly to the relationship. After my interview, I think calls and emotional perception are very important.
+
 
