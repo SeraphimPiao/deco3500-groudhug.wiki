@@ -46,4 +46,5 @@ Secondary feature: Led light, massage
 coding?
 draft by week8 Tuesday
 
-
+Members of our group worked on the ppt based on the parts of the section. This is the PowerPoint we made：https://docs.google.com/presentation/d/1nCUJTo_bhtRcInwyf-DjOot7z9IuotSL/edit?usp=sharing&ouid=104548967987096278205&rtpof=true&sd=true
+And after completing the ppt we had a zoom meeting to practice the whole process.
