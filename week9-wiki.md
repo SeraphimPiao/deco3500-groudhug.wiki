@@ -5,7 +5,6 @@ How to choose a feasible hardware solution to process data and control feedback 
 
 
 Limitation: 
-
 1.No budget  
 2.Lack of knowledge about sensor
 
