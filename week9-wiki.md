@@ -5,7 +5,8 @@ How to choose a feasible hardware solution to process data and control feedback 
 
 
 Limitation: 
-1.No budge  
+
+1.No budget  
 2.Lack of knowledge about sensor
 
 Because four members of our team have completed or are taking courses about Arduino, so Arduino is familiar hardware for us, and Arduino itself is designed for beginners. Some Arduino models have integrated sensors to facilitate our functional deployment.
