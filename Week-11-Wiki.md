@@ -24,3 +24,24 @@ Code:
         }
   }`
 
+However, we find that the rotation of the servo motor takes time to start, which leads to the delay of feedback. At the same time, the touch sensor has a problem with the accuracy of the touch, which requires a large area of contact to be effective, which may lead to test failure. So we finally overturned the plan completely.
+
+![微信图片_202210181428333](https://user-images.githubusercontent.com/90046643/196457527-efb40feb-8446-4e9e-8673-59437304b226.jpg)
+So we chose to use the light sensor instead of the touch sensor. The light sensor can respond to the interaction in an interval, and when the palm taps, it obscures the incoming light from the light sensor, so the light sensor outputs data to trigger feedback. At the same time, we reused the rotor motor.
+
+`void loop()
+{
+  int sensorValue = analogRead(sensorPin);
+  Serial.println(sensorValue);
+  if( sensorValue < sensorAmbient + thresholdMargin)
+  {
+    digitalWrite(motorPin, HIGH);  
+  }
+  else
+  {
+    digitalWrite(motorPin, LOW);  
+  }  
+}`
+
+However, in our internal test, it is found that when the value interval of the light sensor is set in a wide range, the feedback may be triggered in advance when the tapping action is not completely applied, and the vibration feedback is not satisfactory when tapping continuously, which can not achieve the feedback effect of vibrate-stop-vibrate. But if the interval setting is small, there is a situation where feedback cannot be triggered. So we decided to test another sensor.
+
