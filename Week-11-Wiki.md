@@ -27,6 +27,7 @@ However, we find that the rotation of the servo motor takes time to start, which
 
 ![微信图片_202210181428333](https://user-images.githubusercontent.com/90046643/196457527-efb40feb-8446-4e9e-8673-59437304b226.jpg)
 So we chose to use the light sensor instead of the touch sensor. The light sensor can respond to the interaction in an interval, and when the palm taps, it obscures the incoming light from the light sensor, so the light sensor outputs data to trigger feedback. At the same time, we reused the rotor motor.
+Code:  
 
 `void loop()
 {
@@ -46,6 +47,61 @@ However, in our internal test, it is found that when the value interval of the l
 
 Through our previous experience in making prototypes, we came up with the idea of using ultrasonic distance sensors. When the user taps the pillow, the distance between the hand and the pillow will become closer. The vibration sensor will then start working. This fits our requirements very well. At the same time the distance sensor is not easily affected by changes in the environment. So we finally found the right sensor.
 ![IMG_1982 2](https://user-images.githubusercontent.com/111407761/196991626-99023457-c445-41b1-8412-9f25b4e70472.JPG)
+Code:  
+// Reference: https://create.arduino.cc/projecthub/ibrahim-yassine/smart-healthy-chair-102765
+//Dynamic Innovator
+const int trigPin = 9;
+const int echoPin = 10;
+const int buzzer = 11;
+const int ledPin = 13;
+
+// defines variables
+long duration;
+int distance;
+int safetyDistance;
+
+
+void setup() {
+pinMode(trigPin, OUTPUT); // Sets the trigPin as an Output
+pinMode(echoPin, INPUT); // Sets the echoPin as an Input
+pinMode(buzzer, OUTPUT);
+pinMode(ledPin, OUTPUT);
+Serial.begin(9600); // Starts the serial communication
+}
+
+
+void loop() {
+// Clears the trigPin
+digitalWrite(trigPin, LOW);
+delayMicroseconds(2);
+
+// Sets the trigPin on HIGH state for 10 micro seconds
+digitalWrite(trigPin, HIGH);
+delayMicroseconds(10);
+digitalWrite(trigPin, LOW);
+
+// Reads the echoPin, returns the sound wave travel time in microseconds
+duration = pulseIn(echoPin, HIGH);
+
+// Calculating the distance
+distance= duration*0.034/2;
+
+safetyDistance = distance;
+if (safetyDistance <= 20
+){ // Enter the Distance
+  digitalWrite(buzzer, HIGH);
+  digitalWrite(ledPin, HIGH);
+  delay(20);
+}
+else{
+  digitalWrite(buzzer, LOW);
+  digitalWrite(ledPin, LOW);
+  delay(20);
+}
+
+// Prints the distance on the Serial Monitor
+Serial.println(distance);
+}
 
 
 
