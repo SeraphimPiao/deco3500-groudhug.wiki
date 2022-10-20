@@ -3,7 +3,7 @@
 ![poster](https://user-images.githubusercontent.com/90046643/196353545-333bfd94-94e8-4788-b9cc-61b5d7232d1a.jpg)
 # Identify Problem Space & User needs
 ## Long-distance relationship statistics: 
-14 million couples define themselves as a having a long distance relationship and 40% of long-distance relationship ends with a break-up(longdistancerelationshipstatistics, n.d.). Alough 
+14 million couples define themselves as a having a long distance relationship and 40% of long-distance relationship ends with a break-up(longdistancerelationshipstatistics, n.d.). 
 ## Findings from Academic Studies
 ### LDRR relies on "couple technologies" and we had reviewed many of them:
 * Kissenger: https://doi.org/10.1016/j.ijhcs.2014.05.004
