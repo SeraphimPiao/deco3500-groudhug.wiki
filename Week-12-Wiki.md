@@ -1,6 +1,7 @@
 
 
 # User test 
+By this week, the prototype of our project was completed as well. We used the prototype for user testing to see if the product was effective in helping users and how it felt to use it.
 ## System Usability Scale
 ![Screenshot 2022-10-19 012907](https://user-images.githubusercontent.com/90046643/196963333-2cf44ce3-1dd5-4c78-83e5-b67a9e137d93.jpg)
 ![Screenshot 2022-10-19 012953](https://user-images.githubusercontent.com/90046643/196963342-b6cf6bc9-0e65-4bfc-abd0-a4f8f6324fbc.jpg)
