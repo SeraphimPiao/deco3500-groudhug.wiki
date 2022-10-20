@@ -7,6 +7,15 @@ Puyao wang:
 2. interview and targeted users finding: I found five couples which under the long-distance relationship right now and have an interview for one of them.
 I found that different age ranges have different product function requirements. The requirement also depends on how long they've been in a relationship. Otherwise, function designing should focus on different kinds of couples.
 
+interview by Lousi：
+Louis
+"No couple likes long-distance relationships, but having experienced it before makes it not so terrible," Louis says. 
+
+In their daily lives, they used to talk at night before sleeping to communicate about daily chores and share funny stories throughout the day. But Louis often struggles with the inconvenience of communicating at night. He wants to talk in a relaxed situation rather than holding the phone for a long time to ensure the quality of the call.
+
+"I think a callable pillow will make my daily communication more relaxed," Louis said, "and I think the functions can be more diversified, such as listening to songs together or vibrating to wake each other up will be a selling point.
+
+
 3.I created a questionnaire about long-distance couples to gain insight into their needs and possible causes of conflict.
 ![image](https://user-images.githubusercontent.com/62196206/196873253-37c5849e-8826-4d0f-90da-91515c3349e8.png)
 ![image](https://user-images.githubusercontent.com/62196206/196873295-396f79d8-2a34-43b6-9065-effb02b3b27c.png)
