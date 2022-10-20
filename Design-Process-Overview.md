@@ -33,9 +33,9 @@ Reflecting on the research, the current couple technology market leaves a gap in
 # Design iterations
 ## Why the pillow?
 Time in bed is one of the most private times for people, which is also the most relaxed time of the day. Academic studies indicated that having a deep, quality open-hearted conversation would help to maintain a close relationship, while our previous user research indicated that most LDR couples tend to have a bedtime chatting session. Therefore, a pillow was the best choice for us to implement the system since it is not only location specific but also could provide a sense of belonging and companionship.  <br /> 
-# Emotional Perception
+## Emotional Perception
 In response to the user needs, we decided to integrate a emotional perception function into our system. We think that voice is an external expression of emotion, and people have different volumes and tones in different situations. Many studies have also tried to judge emotion by the tone of speech and achieved good results(Amlerová, J.,2017; Wang, 2015), so we think it is reasonable to simulate emotion detection through sound detection. 
-# Remote Interaction
+## Remote Interaction
 Many studies have pointed out physical interaction's importance in maintaining close relationships. That's why we decided to include a remote interaction function in our system. Reflecting on couple technologies like Kissenger and telerobot, it is evident that it is not how big the interaction is but how intimate the interaction is perceived. Therefore, we chose to use a vibrating sensor in our system, which could be used for intimate interactions like massages.
 ## First Prototype
 ![微信图片_202210181428332](https://user-images.githubusercontent.com/90046643/196457368-d4c727f8-1147-4b24-908b-119a58a881ed.jpg)
