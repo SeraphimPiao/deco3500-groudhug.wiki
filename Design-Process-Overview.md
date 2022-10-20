@@ -13,7 +13,7 @@
 * Telepresence Robots & Smart Hometools: https://doi-org.ezproxy.library.uq.edu.au/10.1145/3357236.3395467
 * Smart Pillow: https://2020.design-united.nl/day-1-hybrids/the-making-of-a-smart-pillow/<br />
 Among the existing couple technology, technology that could provide somewhat of a physical presence of each other, especially those which could pass on emotional value(Kissenger, Pocket Bot), are deemed to be more effective than other technologies.<br />
-### User needs that brought up above literatures:
+### User needs that brought up in above literatures:
 * Joint Activity 
 * Physical interaction 
 * Emotional value
