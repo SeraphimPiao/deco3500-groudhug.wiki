@@ -9,8 +9,8 @@ Design new interview question
 How long have you lived separately with your lover?
 Reason?
 Existing project problem.
-Share emotion? Learn love’s emotion?
-
+Share emotion? Learn lover’s emotion?
+Feedback after notification?
 
 Feedback from team stand up:
 After the stand up, we realized that our products could not resolve problems perfectly. According to the feedback, the products can only inform couples that the other party is upset or angry, and then couples still do not know what to do and how to do. Hence, the team should think of a kind of feedback that can be sent to users after emotional perception. Following that, Zhongyang Zheng and Puyao Wang conducted interviews to understand thoughts of users deeply. 
