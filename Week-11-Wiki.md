@@ -42,5 +42,8 @@ So we chose to use the light sensor instead of the touch sensor. The light senso
   }  
 }`
 
-However, in our internal test, it is found that when the value interval of the light sensor is set in a wide range, the feedback may be triggered in advance when the tapping action is not completely applied, and the vibration feedback is not satisfactory when tapping continuously, which can not achieve the feedback effect of vibrate-stop-vibrate. But if the interval setting is small, there is a situation where feedback cannot be triggered. So we decided to test another sensor.
+However, in our internal test, it is found that when the value interval of the light sensor is set in a wide range, the feedback may be triggered in advance when the tapping action is not completely applied, and the vibration feedback is not satisfactory when tapping continuously, which can not achieve the feedback effect of vibrate-stop-vibrate. But if the interval setting is small, there is a situation where feedback cannot be triggered. And the light sensor is affected by the ambient light, we can not find a suitable range of sensor values. In addition, when the user lies on the pillow will block the light sensor, which will cause false touches. After trying to solve the above problems to no avail, we had to start looking for the next sensor.
+
+Through our previous experience in making prototypes, we came up with the idea of using ultrasonic distance sensors. When the user taps the pillow, the distance between the hand and the pillow will become closer. The vibration sensor will then start working. This fits our requirements very well. At the same time the distance sensor is not easily affected by changes in the environment. So we finally found the right sensor.
+
 
