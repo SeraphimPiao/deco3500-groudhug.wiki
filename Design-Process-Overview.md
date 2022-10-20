@@ -2,9 +2,9 @@
 
 ![poster](https://user-images.githubusercontent.com/90046643/196353545-333bfd94-94e8-4788-b9cc-61b5d7232d1a.jpg)
 # Identify Problem Space & User needs
-## Long-distance relationship statistics: 
-14 million couples define themselves as a having a long distance relationship and 40% of long-distance relationship ends with a break-up(longdistancerelationshipstatistics, n.d.). 
+
 ## Findings from Academic Studies
+14 million couples define themselves as a having a long distance relationship and 40% of long-distance relationship ends with a break-up(longdistancerelationshipstatistics, n.d.). 
 ### LDRR relies on "couple technologies" and we had reviewed many of them:
 * Kissenger: https://doi.org/10.1016/j.ijhcs.2014.05.004
 * FurFur: https://doiorg.ezproxy.library.uq.edu.au/10.1145/2851581.2892313
@@ -33,7 +33,10 @@ Reflecting on the research, the current couple technology market leaves a gap in
 # Design iterations
 ## Why the pillow?
 Time in bed is one of the most private times for people, which is also the most relaxed time of the day. Academic studies indicated that having a deep, quality open-hearted conversation would help to maintain a close relationship, while our previous user research indicated that most LDR couples tend to have a bedtime chatting session. Therefore, a pillow was the best choice for us to implement the system since it is not only location specific but also could provide a sense of belonging and companionship.  <br /> 
-
+# Emotional Perception
+In response to the user needs, we decided to integrate a emotional perception function into our system. We think that voice is an external expression of emotion, and people have different volumes and tones in different situations. Many studies have also tried to judge emotion by the tone of speech and achieved good results(Amlerová, J.,2017; Wang, 2015), so we think it is reasonable to simulate emotion detection through sound detection. 
+# Remote Interaction
+Many studies have pointed out physical interaction's importance in maintaining close relationships. That's why we decided to include a remote interaction function in our system. Reflecting on couple technologies like Kissenger and telerobot, it is evident that it is not how big the interaction is but how intimate the interaction is perceived. Therefore, we chose to use a vibrating sensor in our system, which could be used for intimate interactions like massages.
 ## First Prototype
 ![微信图片_202210181428332](https://user-images.githubusercontent.com/90046643/196457368-d4c727f8-1147-4b24-908b-119a58a881ed.jpg)
 <br />
@@ -47,7 +50,7 @@ The picture above is our second prototype, which is achieved through a light sen
 
 ## Final Prototype
 ![微信图片_202210181428334](https://user-images.githubusercontent.com/90046643/196457585-f6fad3d0-1122-4157-a5ba-a03644a45b35.jpg)<br />
-At the third prototype, which is also our last prototype, we switched to using an ultrasonic distance sensor, and the test results of the whole system finally met our expectations. <br />
+At the third prototype, which is also our last prototype, we think that voice is an external expression of emotion, and people have different volumes and tones in different situations. Many studies have also tried to judge emotion by the tone of speech and achieved good results(Amlerová, J.,2017; Wang, 2015), so we think it is reasonable to simulate emotion detection through sound detection. Therefore, we switched to using an ultrasonic distance sensor, and the test results of the whole system finally met our expectations. <br />
 Here's the link to the video of the final prototype<br />
 https://drive.google.com/file/d/1kw834AwkFTi-ayBSi1547G0x3simyW5-/view?usp=sharing
 
@@ -90,6 +93,7 @@ Puyao Wang： In charge of the project in the early stages of the literature as 
 Pinyuan Wang: Project proposal, research, interview, analyzing interview result， user test and analyzing test results, storyboard, wiki design process overview
 
 # References
+Amlerová, J., Laczó, J., Nedelska, Z., Parizkova, M., Vyhnalek, M., Zhang, B., Andel, R., Sheardova, K., & Hort, J. (2017). RECOGNITION OF EMOTIONS FROM VOICE IN MILD COGNITIVE IMPAIRMENT AND ALZHEIMER’S DISEASE DEMENTIA. Alzheimer's & Dementia, 13(7), P1148–P1148. https://doi.org/10.1016/j.jalz.2017.06.1677<br /> 
 Jeff Sauro, P. D. 5 ways to interpret a sus score. https://measuringu.com/interpret-sus-score/ (accessed Oct 19,  2022).<br /> 
 Long Distance Relationship Statistics. (n.d.). Retrieved October 18, 2022, from https://www.longdistancerelationshipstatistics.com/ <br />
 Rempel, J. K.; Holmes, J. G.; Zanna, M. P. Trust in Close Relationships. Journal of Personality and Social Psychology 1985, 49 (1), 95–112.<br /> 
