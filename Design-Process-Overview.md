@@ -96,6 +96,8 @@ Wanqi Yang: Literature research to demonstrate the feasibility and effectiveness
 
 Chaoya Zhang: The presentation and study of problem spaces and related literature research. Positioned our product by studying similar products. User testing of the prototype. Answered questions and added answers in the stand up and exhibit. Completed the creation and design of posters to help make our exhibit and wiki more summarisable and clear.
 
+Jianing Wu: The problem space was researched to help the group determine the direction of the semester project. Implemented the basic functions of the smart pillow using an Arduino board and sensors. Worked with Wanqi Yang to solve the hardware problems encountered in the prototype iteration. Participated in the project demo and was responsible for the introduction and demonstration of the prototype features. Recorded the weekly work progress and was responsible for part of the Wiki documentation.
+
 # References
 Amlerová, J., Laczó, J., Nedelska, Z., Parizkova, M., Vyhnalek, M., Zhang, B., Andel, R., Sheardova, K., & Hort, J. (2017). RECOGNITION OF EMOTIONS FROM VOICE IN MILD COGNITIVE IMPAIRMENT AND ALZHEIMER’S DISEASE DEMENTIA. Alzheimer's & Dementia, 13(7), P1148–P1148. https://doi.org/10.1016/j.jalz.2017.06.1677<br /> 
 Jeff Sauro, P. D. 5 ways to interpret a sus score. https://measuringu.com/interpret-sus-score/ (accessed Oct 19,  2022).<br /> 
