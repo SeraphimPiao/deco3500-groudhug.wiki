@@ -34,6 +34,4 @@ Wanqi Yang:
 Zhongyang Zheng:
 I conducted an interview with a 30 years old lady. She said that she wanted a product with a digital personality of it’s user inside. It’s a kind of ai that can copy the personality of it’s user. For example, if the user likes apple, the ai will say “I like apple” when the ai is asked”what fruit do you like”. 
 
-https://github.com/SeraphimPiao/deco3500-groudhug/wiki/Design-Process-Overview
-
 
