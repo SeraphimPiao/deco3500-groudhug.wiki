@@ -94,6 +94,8 @@ Pinyuan Wang: Project proposal, research, interview, analyzing interview results
 
 Wanqi Yang: Literature research to demonstrate the feasibility and effectiveness of the project through literature investigation, and explore relevant theories to guide the iteration of the project. Participated in the project presentation, speech and manuscript writing. Participated in early user testing. Completed the hardware development and iteration with Jianing Wu, and finally finished the physical computing prototype for evaluation.
 
+Chaoya Zhang: The presentation and study of problem spaces and related literature research. Positioned our product by studying similar products. User testing of the prototype. Answered questions and added answers in the stand up and exhibit. Completed the creation and design of posters to help make our exhibit and wiki more summarisable and clear.
+
 # References
 Amlerová, J., Laczó, J., Nedelska, Z., Parizkova, M., Vyhnalek, M., Zhang, B., Andel, R., Sheardova, K., & Hort, J. (2017). RECOGNITION OF EMOTIONS FROM VOICE IN MILD COGNITIVE IMPAIRMENT AND ALZHEIMER’S DISEASE DEMENTIA. Alzheimer's & Dementia, 13(7), P1148–P1148. https://doi.org/10.1016/j.jalz.2017.06.1677<br /> 
 Jeff Sauro, P. D. 5 ways to interpret a sus score. https://measuringu.com/interpret-sus-score/ (accessed Oct 19,  2022).<br /> 
