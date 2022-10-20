@@ -84,7 +84,7 @@ Overall, according to the results of user tests, it is believed that our prototy
 
 # Work Distribution
 Zhongyang Zheng: Project management, proposal, research, interview, analyzing interview result, plan, ppt, speech, presentation, designer, minute taker, wiki
-<br />
+<br /><br />
 Pinyuan Wang: Project proposal, research, interview, analyzing interview result，user test and analyzing test results, storyboard, wiki design process overview
 
 # References
