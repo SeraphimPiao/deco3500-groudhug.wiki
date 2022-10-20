@@ -83,7 +83,7 @@ Overall, according to the results of user tests, it is believed that our prototy
 
 
 # Work Distribution
-Zhongyang Zheng: Project management, proposal, research, interview, analyzing interview result, plan, ppt, speech, presentation, designer, minute taker, wiki，leader
+Zhongyang Zheng: Project management, proposal, research, interview, analyzing interview result, plan, ppt, speech, presentation, designer, minute taker, wiki
 
 # References
 Jeff Sauro, P. D. 5 ways to interpret a sus score. https://measuringu.com/interpret-sus-score/ (accessed Oct 19,  2022).<br /> 
