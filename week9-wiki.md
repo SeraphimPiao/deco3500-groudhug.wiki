@@ -12,11 +12,11 @@ In our ideation process, we think that voice is an external expression of emotio
 
 Because four members of our team have completed or are taking courses about Arduino, so Arduino is familiar hardware for us, and Arduino itself is designed for beginners. Some Arduino models have integrated sensors to facilitate our functional deployment.
 
-After considering the processing power of Arduino, we realize that our voice detection needs to be more simplified, but this simplification can no longer fully achieve the decided function, so it will still be a simulation, so we decided to use the decibel size of speech to simulate the judgment mechanism of emotional ups and downs.
+After considering the processing power of Arduino, we realize that our voice detection needs to be more simplified, but this simplification can no longer fully achieve the decided function, so it will still be a simulation, so we decided to use the decibel size of speech to simulate the judgment mechanism of emotional ups and downs. What is clear is that the decibel level of a person's voice is low when they are depressed. The opposite is true when a person is feeling angry, the decibel level is very high. So we can monitor the difference in decibels between these two emotions to simulate the emotion detection function.
 
 At Studio, our team member introduced his experience with lilypad, considering that lilypad integrates a variety of sensors. The accelerometer and light sensor can be used to simulate touch interaction.
 
-We will use Arduino Lilypad to implement the function because we have learnt how to use it in our previous courses. 
+We will use Arduino Lilypad to implement the function because we have learned how to use it in our previous courses. 
 ![WechatIMG332](https://user-images.githubusercontent.com/111407761/193953478-a88df835-cd36-462e-a696-8ce95550265c.jpeg)
 
 
