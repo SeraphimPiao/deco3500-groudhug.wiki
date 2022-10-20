@@ -18,7 +18,7 @@ They are all around 22-27 years old. Some are both two are taking the test, and 
 
 
 Feedback   
-In the first round of tests, the overall feedback was that most users reported that the experience of talking to pillows was not as good as that of wireless headphones, but the vibration made them feel like they were no longer talking to a cold video chat. So we removed the pillow call function in the iteration but retained it.
+From test, the overall feedback was that most users reported that the experience of talking to pillows was not as good as that of wireless headphones, but the vibration made them feel like they were no longer talking to a cold video chat. So we removed the pillow call function in the iteration but retained it.
 
 
 
