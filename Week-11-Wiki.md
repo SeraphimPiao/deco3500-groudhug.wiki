@@ -6,6 +6,7 @@ After the accelerometer, we chose the touch sensor to achieve our tap interactio
 At the same time, we cooperate with the servo motor to generate vibration feedback. The reason for choosing the servo motor is that we think that the vibration of the rotor motor owned by the laboratory is a little weak and can not reach the vibration we need.
 
 Code:  
+
 `void loop() {
    currentState = digitalRead(SENSOR_PIN);
 
