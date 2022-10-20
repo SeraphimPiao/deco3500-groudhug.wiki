@@ -1,15 +1,13 @@
 We conducted a pre-user test before our prototype was completed. 
 
-Test process:
-
+Test process:  
 We put the phone into the pillow and dialled the phone, asking the tester to talk with the pillow, and we triggered the phone to vibrate during the call to simulate the other party's interactive feedback on the pillow.
 
-Evaluation method
-
+Evaluation method  
 Think aloud
 
 
-Data Quote:
+Data Quote:  
 They are all around 22-27 years old. Some are both two are taking the test, and some are just one of them taking the test. But it doesn’t affect our evaluation result, so we didn’t match the information to each quote for privacy considerations.   
 “It's stupid to talk to the pillow. It's more tiring than talking on my cell phone.”  
 “When we were chatting happily, the phone suddenly vibrated. I had a feeling that our laugh made the house collapse.”  
@@ -19,6 +17,5 @@ They are all around 22-27 years old. Some are both two are taking the test, and 
 “Although I have wireless headphones, I think it feels better to be interrupted to let you know that he is focused on talking to you, but it is a bit strange to talk to the pillow as if the pillow is my boyfriend.”  
 
 
-Feedback 
-
+Feedback   
 In the first round of tests, the overall feedback was that most users reported that the experience of talking to pillows was not as good as that of wireless headphones, but the vibration made them feel like they were no longer talking to a cold video chat. So we removed the pillow call function in the iteration but retained it.
