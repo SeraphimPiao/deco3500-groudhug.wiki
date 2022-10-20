@@ -2,6 +2,8 @@ The pat interaction in the pillow:
 
 Solution->Accelerometer  
 Using the X, Y, and Z axis changed values to monitor the nuance displacement of the pillow surface that can be equal to detect the pat action of the user.
+  
+Code:  
 `void loop() {
   leftButtonPressed = CircuitPlayground.leftButton();
   rightButtonPressed = CircuitPlayground.rightButton();
