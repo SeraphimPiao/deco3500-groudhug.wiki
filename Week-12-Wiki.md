@@ -16,6 +16,7 @@ Firstly, box for questions 3 and 4 are relatively longer than others, which indi
 ![interview 2 data](https://user-images.githubusercontent.com/90046643/196964136-6aa86751-5a58-4eaa-93f8-b03ed0a796ab.jpg)<br />
 As a result, 6 out of 7 people said that this system might help long-distance romantic relationships by improving their communication and enabling their loved ones to know them better.<br />
 There is some excellent advice on how to expand the function; for example, participants said that they might not use the pillow if there had been serious conflicts between them. This actually inspired us that maybe we can make two kinds of pillow, one for a man and one for a woman. Or integrate the system into smaller objects that could be carried around.
+
 This can be found through SUS tests as well as interviews. Our products are very easy to use and have a good perception. The surprise is that the majority of users are convinced that the product can improve the relationship of long-distance couples. Not only that, but we also received a number of feedback and suggestions. In the future and as technology allows, we can improve our project based on feedback and suggestions.
 
 # References
