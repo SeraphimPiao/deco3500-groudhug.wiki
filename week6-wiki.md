@@ -7,6 +7,18 @@ Puyao wang:
 2. interview and targeted users finding: I found five couples which under the long-distance relationship right now and have an interview for one of them.
 I found that different age ranges have different product function requirements. The requirement also depends on how long they've been in a relationship. Otherwise, function designing should focus on different kinds of couples.
 
+3.I created a questionnaire about long-distance couples to gain insight into their needs and possible causes of conflict.
+![image](https://user-images.githubusercontent.com/62196206/196873253-37c5849e-8826-4d0f-90da-91515c3349e8.png)
+![image](https://user-images.githubusercontent.com/62196206/196873295-396f79d8-2a34-43b6-9065-effb02b3b27c.png)
+![image](https://user-images.githubusercontent.com/62196206/196873345-6ed1d9a0-8d48-416a-9a7c-38be18d235f2.png)
+![image](https://user-images.githubusercontent.com/62196206/196873366-802a9e8e-6941-4435-8af4-c5e092138357.png)
+![image](https://user-images.githubusercontent.com/62196206/196873408-e79bef96-a5a3-4db1-9114-b943fa851a41.png)
+![image](https://user-images.githubusercontent.com/62196206/196873438-ea03d4d1-e5e7-4760-9898-e419f2e063bd.png)
+![image](https://user-images.githubusercontent.com/62196206/196873489-3349003a-39d2-4db7-a121-d4ebef738c9e.png)
+
+
+
+
 Wanqi Yang:
 1. conducting research and literature to find out what kind of physical feedback is essential to our product. After initial screening, I believe that tactile and visual feedback is necessary.
 
