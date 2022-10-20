@@ -9,7 +9,6 @@ Code:
 
 `void loop() {
    currentState = digitalRead(SENSOR_PIN);
-
    if(currentState == HIGH){
    Serial.println("The sensor is touched");
    count=999;
@@ -21,7 +20,6 @@ Code:
       Myservo.write(0);
       count++;
       delay(15);
-  
         }
   }`
 
