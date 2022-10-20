@@ -90,7 +90,9 @@ Zhongyang Zheng: Project management, proposal, research, interview, analyzing in
 
 Puyao Wang： In charge of the project in the early stages of the literature as well as similar products to investigate—questionnaire design, delivery, return, and data analysis before product iteration. Also, find potential customers with experience in long-distance relationships to conduct one-on-one interviews and summarize them. In the follow-up stand-up presentation, I was responsible for creating part of the PowerPoint, explaining the findings of our project through the preliminary research, and summarizing them. Conducted a second interview and simple user survey after the product was in the design phase, which helped the product team to make changes to the product design. The final presentation is responsible for the presentation and for adding to the weekly wiki to ensure that the group's work is accurately uploaded.
 <br /><br />
-Pinyuan Wang: Project proposal, research, interview, analyzing interview result， user test and analyzing test results, storyboard, wiki design process overview
+Pinyuan Wang: Project proposal, research, interview, analyzing interview results， user test and analyzing test results, storyboard, wiki design process overview
+
+Wanqi Yang: Literature research to demonstrate the feasibility and effectiveness of the project through literature investigation, and explore relevant theories to guide the iteration of the project. Participated in the project presentation, speech and manuscript writing. Participated in early user testing. Completed the hardware development and iteration with Jianing Wu, and finally finished the physical computing prototype for evaluation.
 
 # References
 Amlerová, J., Laczó, J., Nedelska, Z., Parizkova, M., Vyhnalek, M., Zhang, B., Andel, R., Sheardova, K., & Hort, J. (2017). RECOGNITION OF EMOTIONS FROM VOICE IN MILD COGNITIVE IMPAIRMENT AND ALZHEIMER’S DISEASE DEMENTIA. Alzheimer's & Dementia, 13(7), P1148–P1148. https://doi.org/10.1016/j.jalz.2017.06.1677<br /> 
