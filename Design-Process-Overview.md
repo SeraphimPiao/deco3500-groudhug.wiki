@@ -78,7 +78,7 @@ After users had played with the prototype and were familiar with the concept, we
 As a result, 6 out of 7 people said that this system might help long-distance romantic relationships by improving their communication and enabling their loved ones to know them better.<br />
 ![interview 2 data](https://user-images.githubusercontent.com/90046643/196616783-da0b1d28-2417-4a2a-9009-6990e775500b.jpg)<br />
 However, there is also some excellent advice on how to expand the function; for example, participants said that they might not use the pillow if there had been serious conflicts between them. This actually inspired us that maybe we can make two kinds of a pillow, one for a man and one for a woman. Or integrate the system into smaller objects that could be carried around. <br />
-Overall, according to the results of user tests, it is believed that our prototype has approached the solution of the problem space through a novel path.      
+Overall, according to the results of user tests, it is believed that our prototype has approached the solution to the problem space through a novel path.      
 
 
 
