@@ -2,7 +2,9 @@
 
 ![poster](https://user-images.githubusercontent.com/90046643/196353545-333bfd94-94e8-4788-b9cc-61b5d7232d1a.jpg)
 # Design Frame Work 
-This WIKI page is a synthesised documentation of work. It is structured according to the project progression, and it explains how we developped our concept and prototype from the very begining of the project.
+This WIKI page is a synthesised documentation of work. It is structured according to the project progression, and it explains how we developped our concept and prototype from the very begining of the project.<br />
+![framework](https://user-images.githubusercontent.com/89175460/197097741-c1d68727-c8a7-4b9d-bea1-04d255820302.PNG)
+Source: http://designforlocation.org/nodes.html
 # Identify Problem Space & User needs
 
 ## Findings from Academic Studies
