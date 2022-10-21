@@ -23,6 +23,8 @@ Code:
         }
   }`
 
+The code is modified on the basis of the code from: https://create.arduino.cc/projecthub/akshayjoseph666/servo-motor-interface-with-arduino-uno-9693ad
+
 However, we find that the rotation of the servo motor takes time to start, which leads to the delay of feedback. At the same time, the touch sensor has a problem with the accuracy of the touch, which requires a large area of contact to be effective, which may lead to test failure. So we finally overturned the plan completely.
 
 ![微信图片_202210181428333](https://user-images.githubusercontent.com/90046643/196457527-efb40feb-8446-4e9e-8673-59437304b226.jpg)
@@ -42,6 +44,8 @@ Code:
     digitalWrite(motorPin, LOW);  
   }  
 }`
+
+The code is from: https://techzeero.com/arduino-tutorials/vibration-motor-with-arduino/
 
 However, in our internal test, it is found that when the value interval of the light sensor is set in a wide range, the feedback may be triggered in advance when the tapping action is not completely applied, and the vibration feedback is not satisfactory when tapping continuously, which can not achieve the feedback effect of vibrate-stop-vibrate. But if the interval setting is small, there is a situation where feedback cannot be triggered. And the light sensor is affected by the ambient light, we can not find a suitable range of sensor values. In addition, when the user lies on the pillow will block the light sensor, which will cause false touches. After trying to solve the above problems to no avail, we had to start looking for the next sensor.
 
