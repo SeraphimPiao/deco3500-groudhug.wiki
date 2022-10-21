@@ -38,7 +38,7 @@ Time in bed is one of the most private times for people, which is also the most 
 ## Emotional Perception
 In response to the user needs, we decided to integrate an emotional perception function into our system to avoid emotional misjudgment of one party against the other due to interference from circumstance factors or lack of information in the media process. To simulate this function in our stage, we think that voice is a good choice because it is an external expression of emotion, and people have different volumes and tones in different situations. Many studies have also tried to judge emotion by the tone of speech and achieved good results(Amlerová, J.,2017; Wang, 2015), so we think it is reasonable to simulate emotion detection through sound detection. 
 ## Remote Interaction
-Many studies have pointed out physical interaction's importance in maintaining close relationships. That's why we decided to include a remote interaction function in our system. Reflecting on couple of technologies like Kissenger and telerobot, it is evident that it is not how big the interaction is but how intimate the interaction is perceived. Therefore, we chose to use a vibrating sensor in our system, which could be used for intimate interactions like massages.
+Many studies have pointed out physical interaction's importance in maintaining close relationships(Saadatian et al., 2014, Stafford & Canary, 2006). That's why we decided to include a remote interaction function in our system. Reflecting on couple of technologies like Kissenger and telerobot, it is evident that it is not how big the interaction is but how intimate the interaction is perceived. Therefore, we chose to use a vibrating sensor in our system, which could be used for intimate interactions like massages.
 ## First Prototype
 ![微信图片_202210181428332](https://user-images.githubusercontent.com/90046643/196457368-d4c727f8-1147-4b24-908b-119a58a881ed.jpg)
 <br />
@@ -106,5 +106,6 @@ Amlerová, J., Laczó, J., Nedelska, Z., Parizkova, M., Vyhnalek, M., Zhang, B.,
 Jeff Sauro, P. D. 5 ways to interpret a sus score. https://measuringu.com/interpret-sus-score/ (accessed Oct 19,  2022).<br /> 
 Long Distance Relationship Statistics. (n.d.). Retrieved October 18, 2022, from https://www.longdistancerelationshipstatistics.com/ <br />
 Rempel, J. K.; Holmes, J. G.; Zanna, M. P. Trust in Close Relationships. Journal of Personality and Social Psychology 1985, 49 (1), 95–112.<br /> 
+Saadatian, E.; Samani, H.; Parsani, R.; Pandey, A. V.; Li, J.; Tejada, L.; Cheok, A. D.; Nakatsu, R. Mediating Intimacy in Long-Distance Relationships Using Kiss Messaging. International Journal of Human-Computer Studies 2014, 72 (10-11), 736–746. <br />
 Stafford, L.; Canary, D. J. Equity and Interdependence as Predictors of Relational Maintenance Strategies. Journal of Family Communication 2006, 6 (4), 227–254. <br />
 Taneja, S., & Goyal, P. (2020). Impact of Physical Proximity in Romantic Relationships on Trust, Commitment and Relationship Satisfaction among Young Adults. Indian Journal of Mental Health, 7(1), 15-20.
