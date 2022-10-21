@@ -1,6 +1,6 @@
 For this week, the team groundhog do 👍 
 
-We had a meeting to discuss our previous peer assessment and determined our project focus on improving the online communication experience between the long-distance relationship couple. 
+We had a meeting to discuss our previous peer assessment and determined our project focus on improving the online communication experience between the long-distance relationship couple. We had done the literature review in the existing technologies.(19/Oct: this part has been moved to the overview https://github.com/SeraphimPiao/deco3500-groudhug/wiki/Design-Process-Overview#ldrr-relies-on-couple-technologies-and-we-had-reviewed-many-of-them)
 
 Puyao wang: 
 1. academic research：https://2020.design-united.nl/day-1-hybrids/the-making-of-a-smart-pillow/  it is a smart pillow design that can detect sense pressure. it may inspire us on the prototype of our project.
