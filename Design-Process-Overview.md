@@ -1,15 +1,17 @@
 
 
 ![poster](https://user-images.githubusercontent.com/90046643/196353545-333bfd94-94e8-4788-b9cc-61b5d7232d1a.jpg)
-# Design Frame Work 
-This WIKI page is a synthesised documentation of work. It is structured according to the project progression, and it explains how we developped our concept and prototype from the very begining of the project.<br />
+
 ![framework](https://user-images.githubusercontent.com/89175460/197103301-56084c67-1dbe-4eb1-bb29-fa0e1fd1a278.PNG)
 
 Source: http://designforlocation.org/nodes.html
-# Identify Problem Space & User needs
 
-## Findings from Academic Studies
- Our ability to empathise is central to our existence as human beings. It has contributed greatly to our evolution as a species and remains key to our relationships with family, friends and colleagues. (Camilo et al.,2022) Long-distance couples in particular often face challenges in maintaining their relationships, as computer-mediated communication tools often support only limited relationship-maintaining behaviours.(Lillian Yang et al. 2020)
+
+# Design Framework: Design For Location Dependence.
+![diagram](https://user-images.githubusercontent.com/90046643/197106795-a156ae7a-7f26-42f9-b82f-54a025d8a39f.png)
+# Identify Problem Space & User needs(motivations, aims)
+## Findings from Academic Studies(inspiration)
+Our ability to empathise is central to our existence as human beings. It has contributed greatly to our evolution as a species and remains key to our relationships with family, friends and colleagues. (Camilo et al.,2022) Long-distance couples in particular often face challenges in maintaining their relationships, as computer-mediated communication tools often support only limited relationship-maintaining behaviours.(Lillian Yang et al. 2020)
 
 14 million couples define themselves as a having a long distance relationship and 40% of long-distance relationship ends with a break-up(longdistancerelationshipstatistics, n.d.). 
 ### LDRR relies on "couple technologies" and we had reviewed many of them:
@@ -20,7 +22,7 @@ Source: http://designforlocation.org/nodes.html
 * Telepresence Robots & Smart Hometools: https://doi-org.ezproxy.library.uq.edu.au/10.1145/3357236.3395467
 * Smart Pillow: https://2020.design-united.nl/day-1-hybrids/the-making-of-a-smart-pillow/<br />
 Among the existing couple technology, technology that could provide somewhat of a physical presence of each other, especially those which could pass on emotional value(Kissenger, Pocket Bot), are deemed to be more effective than other technologies.<br />
-### User needs that brought up in above literatures:
+### User needs that brought up in above literatures(People):
 * Joint Activity 
 * Physical interaction 
 * Emotional value
@@ -38,24 +40,29 @@ Reflecting on the research, the current couple technology market leaves a gap in
    
 
 # Design iterations
-## Why the pillow?
+## Why the pillow?(Site)
 Time in bed is one of the most private times for people, which is also the most relaxed time of the day. Academic studies indicated that having a deep, quality open-hearted conversation would help to maintain a close relationship, while our previous user research indicated that most LDR couples tend to have a bedtime chatting session. Therefore, a pillow was the best choice for us to implement the system since it is not only location specific but also could provide a sense of belonging and companionship.  <br /> 
-## Emotional Perception
+## Emotional Perception(Nodes&Theme)
 In response to the user needs, we decided to integrate an emotional perception function into our system to avoid emotional misjudgment of one party against the other due to interference from circumstance factors or missing information in the transmission process(Vincenza Tudini,2015; Wang, N.,2017). To simulate this function in our stage, we think that voice is a good choice because it is an external expression of emotion, and people have different volumes and tones in different situations. Many studies have also tried to judge emotion by the tone of speech and achieved good results(Amlerová, J.,2017; Wang, 2015), so we think it is reasonable to simulate emotion detection through sound detection. 
-## Remote Interaction
+
+## Remote Interaction(Nodes&Theme)
 Many studies have pointed out physical interaction's importance in maintaining close relationships(Saadatian et al., 2014, Stafford & Canary, 2006). That's why we decided to include a remote interaction function in our system. Reflecting on couple of technologies like Kissenger and telerobot, it is evident that it is not how big the interaction is but how intimate the interaction is perceived. Therefore, we chose to use a vibrating sensor in our system, which could be used for intimate interactions like massages.
-## First Prototype
+
+## Desired Outcome(Outcomes)
+By using our system, distant couple can have samll but intimate interactions and become more emotionally valuable for each other, hence maintain relationship.
+
+## First Prototype(Resources & tools)
 ![微信图片_202210181428332](https://user-images.githubusercontent.com/90046643/196457368-d4c727f8-1147-4b24-908b-119a58a881ed.jpg)
 <br />
 The picture above is the prototype that we have made. We choose an Arduino board with a touch sensor and a servo motor to implement the idea because they are relatively mature hardware platforms and easy to learn. Also, the whole system is small and can be easily embedded with a pillow without sabotaging the comfort. <br />
 However, after testing, the servo motor could not vibrate at the level we expected, and the touch sensor was not sensitive enough to realize the function. So we had no choice but to give up on this prototype. However, the combination of an Arduino board and small sensors is a workable solution, and it just needs to be replaced with other sensors.   
 
-## Second Prototype
+## Second Prototype(Resources & tools)
 ![微信图片_202210181428333](https://user-images.githubusercontent.com/90046643/196457527-efb40feb-8446-4e9e-8673-59437304b226.jpg)<br />
 
 The picture above is our second prototype, which is achieved through a light sensor and rotor motor. After finishing some tests, the rotor motor met our expectations. However, the light sensor could not do so. Therefore, we ditched the light sensor and started looking for another type of sensor for the next iteration. 
 
-## Final Prototype
+## Final Prototype(Resources & tools)
 ![微信图片_202210181428334](https://user-images.githubusercontent.com/90046643/196457585-f6fad3d0-1122-4157-a5ba-a03644a45b35.jpg)<br />
 At the third prototype, which is also our last prototype, we think that voice is an external expression of emotion, and people have different volumes and tones in different situations. Many studies have also tried to judge emotion by the tone of speech and achieved good results(Amlerová, J.,2017; Wang, 2015), so we think it is reasonable to simulate emotion detection through sound detection. Therefore, we switched to using an ultrasonic distance sensor, and the test results of the whole system finally met our expectations. <br />
 Here's the link to the video of the final prototype<br />
