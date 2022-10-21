@@ -6,6 +6,7 @@ This WIKI page is a synthesised documentation of work. It is structured accordin
 # Identify Problem Space & User needs
 
 ## Findings from Academic Studies
+ Our ability to empathise is central to our existence as human beings. It has contributed greatly to our evolution as a species and remains key to our relationships with family, friends and colleagues. (Camilo et al.,2022) Long-distance couples in particular often face challenges in maintaining their relationships, as computer-mediated communication tools often support only limited relationship-maintaining behaviours.(Lillian Yang et al. 2020)
 14 million couples define themselves as a having a long distance relationship and 40% of long-distance relationship ends with a break-up(longdistancerelationshipstatistics, n.d.). 
 ### LDRR relies on "couple technologies" and we had reviewed many of them:
 * Kissenger: https://doi.org/10.1016/j.ijhcs.2014.05.004
@@ -106,6 +107,7 @@ Amlerová, J., Laczó, J., Nedelska, Z., Parizkova, M., Vyhnalek, M., Zhang, B.,
 Jeff Sauro, P. D. 5 ways to interpret a sus score. https://measuringu.com/interpret-sus-score/ (accessed Oct 19,  2022).<br /> 
 Long Distance Relationship Statistics. (n.d.). Retrieved October 18, 2022, from https://www.longdistancerelationshipstatistics.com/ <br />
 Rempel, J. K.; Holmes, J. G.; Zanna, M. P. Trust in Close Relationships. Journal of Personality and Social Psychology 1985, 49 (1), 95–112.<br /> 
+Rojas, C., Zuccarelli, E., Chin, A., Patekar, G., Esquivel, D., &amp; Maes, P. (2022). Towards enhancing empathy through emotion augmented remote communication. CHI Conference on Human Factors in Computing Systems Extended Abstracts. 454(1-9),https://doi.org/10.1145/3491101.3519797 
 Saadatian, E.; Samani, H.; Parsani, R.; Pandey, A. V.; Li, J.; Tejada, L.; Cheok, A. D.; Nakatsu, R. Mediating Intimacy in Long-Distance Relationships Using Kiss Messaging. International Journal of Human-Computer Studies 2014, 72 (10-11), 736–746. <br />
 Stafford, L.; Canary, D. J. Equity and Interdependence as Predictors of Relational Maintenance Strategies. Journal of Family Communication 2006, 6 (4), 227–254. <br />
 Vincenza Tudini (2015) Extending Prior Posts in Dyadic Online Text Chat, Discourse Processes, 52:8, 642-669, DOI: 10.1080/0163853X.2014.969138
@@ -113,3 +115,4 @@ https://doi.org/10.1080/0163853X.2014.969138<br />
 Wang, N., Ahn, J. and Boulic, R., 2017. Evaluating the Sensitivity to Virtual Characters Facial Asymmetry in Emotion Synthesis. Applied Artificial Intelligence, 31(2), pp.103-118.
 https://doi.org/10.1080/08839514.2017.1299983<br />
 Taneja, S., & Goyal, P. (2020). Impact of Physical Proximity in Romantic Relationships on Trust, Commitment and Relationship Satisfaction among Young Adults. Indian Journal of Mental Health, 7(1), 15-20.
+Yang, L., &amp; Neustaedter, C. (2020). An autobiographical design study of a long distance relationship. Proceedings of the 2020 ACM Designing Interactive Systems Conference. pp.129-141，https://doi.org/10.1145/3357236.3395467 
