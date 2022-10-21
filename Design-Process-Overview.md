@@ -1,6 +1,8 @@
 
 
 ![poster](https://user-images.githubusercontent.com/90046643/196353545-333bfd94-94e8-4788-b9cc-61b5d7232d1a.jpg)
+# Design Frame Work 
+This WIKI page is a synthesised documentation of work. It is structured according to the project progression, and it explains how we developped our concept and prototype from the very begining of the project.
 # Identify Problem Space & User needs
 
 ## Findings from Academic Studies
