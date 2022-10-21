@@ -7,6 +7,7 @@ This WIKI page is a synthesised documentation of work. It is structured accordin
 
 ## Findings from Academic Studies
  Our ability to empathise is central to our existence as human beings. It has contributed greatly to our evolution as a species and remains key to our relationships with family, friends and colleagues. (Camilo et al.,2022) Long-distance couples in particular often face challenges in maintaining their relationships, as computer-mediated communication tools often support only limited relationship-maintaining behaviours.(Lillian Yang et al. 2020)
+
 14 million couples define themselves as a having a long distance relationship and 40% of long-distance relationship ends with a break-up(longdistancerelationshipstatistics, n.d.). 
 ### LDRR relies on "couple technologies" and we had reviewed many of them:
 * Kissenger: https://doi.org/10.1016/j.ijhcs.2014.05.004
