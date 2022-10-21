@@ -119,3 +119,4 @@ Wang, N., Ahn, J. and Boulic, R., 2017. Evaluating the Sensitivity to Virtual Ch
 https://doi.org/10.1080/08839514.2017.1299983<br />
 Taneja, S., & Goyal, P. (2020). Impact of Physical Proximity in Romantic Relationships on Trust, Commitment and Relationship Satisfaction among Young Adults. Indian Journal of Mental Health, 7(1), 15-20.
 Yang, L., &amp; Neustaedter, C. (2020). An autobiographical design study of a long distance relationship. Proceedings of the 2020 ACM Designing Interactive Systems Conference. pp.129-141，https://doi.org/10.1145/3357236.3395467 
+http://designforlocation.org/nodes.html
