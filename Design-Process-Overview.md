@@ -2,13 +2,14 @@
 
 ![poster](https://user-images.githubusercontent.com/90046643/196353545-333bfd94-94e8-4788-b9cc-61b5d7232d1a.jpg)
 
-![framework](https://user-images.githubusercontent.com/89175460/197103301-56084c67-1dbe-4eb1-bb29-fa0e1fd1a278.PNG)
 
-Source: http://designforlocation.org/nodes.html
+
+
 
 
 # Design Framework: Design For Location Dependence.
 ![diagram](https://user-images.githubusercontent.com/90046643/197106795-a156ae7a-7f26-42f9-b82f-54a025d8a39f.png)
+Source: http://designforlocation.org/nodes.html
 # Identify Problem Space & User needs(motivations, aims)
 ## Findings from Academic Studies(inspiration)
 Our ability to empathise is central to our existence as human beings. It has contributed greatly to our evolution as a species and remains key to our relationships with family, friends and colleagues. (Camilo et al.,2022) Long-distance couples in particular often face challenges in maintaining their relationships, as computer-mediated communication tools often support only limited relationship-maintaining behaviours.(Lillian Yang et al. 2020)
