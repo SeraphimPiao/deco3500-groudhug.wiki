@@ -61,7 +61,7 @@ https://drive.google.com/file/d/1kw834AwkFTi-ayBSi1547G0x3simyW5-/view?usp=shari
 
 ![微信图片_202210181428335](https://user-images.githubusercontent.com/90046643/196583554-b064a8ad-79dc-445b-a7ac-c8edbe3b3e26.jpg)
 
-After testing the function of the prototype, we decided to test its usability. 
+After testing the function of the prototype, we recruited participants to test our products' usability. 
 ## System Usability Scale(SUS)
 
 The System Usability Scale is technology-independent and sample size-independent. It invites users to fully experience the system first, then fills out the scale we had given them. In this case, we invited seven users (four men and three women) between the age of 18-25 who had or were in a long-distance relationship to use our prototype. Afterward, we asked them to fill out the classic 10-item SUS questionnaire with five response options.
